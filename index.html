@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP dan Geolocation Tracker (Edukasi & Izin)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📍 Pelacak Lokasi dengan Izin (Edukasi)</h1>
+        <p class="description">
+            Untuk tujuan pembelajaran, Anda dapat melihat lokasi berdasarkan IP (umum) dan 
+            berdasarkan GPS browser (akurat) **setelah Anda menekan tombol dan memberikan izin**.
+        </p>
+        
+        <div class="card ip-info">
+            <h2>Informasi Berbasis IP (Otomatis)</h2>
+            <p><strong>Alamat IP Anda:</strong> <span id="ipAddress">Memuat...</span></p>
+            <p><strong>Lokasi Umum:</strong> <span id="ipLocation">Memuat...</span></p>
+        </div>
+
+        <button id="getGeoLocationButton" class="geo-button">
+            Minta Izin & Dapatkan Lokasi Akurat (GPS)
+        </button>
+
+        <div id="geoResults" class="card geo-info hidden">
+            <h2>Hasil Geolocation Browser (Membutuhkan Izin)</h2>
+            <p><strong>Status Izin:</strong> <span id="permissionStatus" class="status-pending">Menunggu Aksi</span></p>
+            <p><strong>Koordinat Lintang (Latitude):</strong> <span id="latitude">N/A</span></p>
+            <p><strong>Koordinat Bujur (Longitude):</strong> <span id="longitude">N/A</span></p>
+            <p class="warning-note">⚠️ Lokasi ini adalah lokasi perangkat Anda saat ini (jika diizinkan), dan jauh lebih akurat daripada pelacakan IP.</p>
+        </div>
+        
+        <div id="errorMessage" class="error-message hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
